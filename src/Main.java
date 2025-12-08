@@ -5,6 +5,6 @@ import ReservasCine.ReservasCine;
 public class Main {
     public static void main(String[] args) {
         ReservasCine.inicializar();
-        SistemaPedidosCafeteria.Main.inicio();
+        SistemaPedidosCafeteria.Main.iniciar();
     }
 }
